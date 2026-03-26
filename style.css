@@ -1,0 +1,42 @@
+.Container-menu {
+    max-width: 700px;
+    min-height: 30px;
+    margin: 0 auto;
+    padding: 10px;
+    
+    display: flex;
+    gap: 10px;
+    justify-content: space-between;
+    border-radius: 10px ;
+    
+
+}
+
+
+.outils {
+   background: rgba(128, 128, 128, 0.129);
+   border: 2px solid #111;
+   padding: 20px;
+   color: #f1f1f1;
+   justify-content: space-between;
+   border-radius: 10px;
+}
+
+
+.mainIntro {
+    text-align: flex-start;
+    color: rgba(20, 29, 6, 0.834);
+}
+
+
+.Menu1 {
+background-color: #111;
+color: #f1f1f1;
+padding: 5px;
+}
+
+
+.img {
+    display: flex;
+    justify-content: center;
+}
